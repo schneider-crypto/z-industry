@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Innovation — Z-industry",
+    "description": "The innovation fields explored by Z-industry: artificial intelligence, digital education, software, automation, immersive technologies and digital services."
+  },
+  "hero": {
+    "eyebrow": "Innovation",
+    "title": "The fields we are exploring.",
+    "lead": "A technology vision under construction. These areas describe our intentions: they do not mean that matching products already exist."
+  },
+  "notice": {
+    "title": "A vision, not a track record",
+    "text": "The fields below are research and development directions. See the Ecosystem page for the real status of each product."
+  },
+  "labels": {
+    "stage": "Exploration",
+    "directions": "Directions considered",
+    "relatedProjects": "Related products",
+    "noRelated": "No related product at the moment."
+  },
+  "domains": {
+    "ai": {
+      "text": "AI assistants and tools serving concrete uses: learning, creating, automating.",
+      "directions": ["Specialised assistants", "Personalised learning", "Creative support tools"]
+    },
+    "education": {
+      "text": "Interactive, measurable and accessible learning paths, from languages to the driving theory test.",
+      "directions": ["Interactive exercises", "Progress tracking", "Assessment and revision"]
+    },
+    "software": {
+      "text": "Design of software and of web and mobile applications, built on a maintainable architecture.",
+      "directions": ["Web applications", "Mobile applications", "Scalable platforms"]
+    },
+    "automation": {
+      "text": "Automating repetitive tasks to free up time and reduce errors.",
+      "directions": ["Automated workflows", "Integrations between services", "Operational assistants"]
+    },
+    "immersive": {
+      "text": "A longer-term exploration of immersive technologies and the metaverse.",
+      "directions": ["3D experiences", "Virtual collaborative spaces", "Technology watch"]
+    },
+    "services": {
+      "text": "Complementary digital services designed to support the products of the ecosystem.",
+      "directions": ["Online services", "Tools for businesses", "Digital support"]
+    }
+  },
+  "cta": {
+    "title": "Follow the real progress",
+    "text": "The ecosystem page states each product's status: concept, in development, beta or available.",
+    "button": "See the ecosystem"
+  }
+}

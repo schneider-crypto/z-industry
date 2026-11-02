@@ -1,0 +1,94 @@
+{
+  "seo": {
+    "title": "About — Z-industry",
+    "description": "Origin, mission, vision and philosophy of Z-industry: a technology venture under construction with international ambitions."
+  },
+  "hero": {
+    "eyebrow": "About",
+    "title": "A new generation of digital industry.",
+    "lead": "Z-industry is a project under construction. Here is where it comes from, what it aims to achieve and how it intends to get there."
+  },
+  "origin": {
+    "eyebrow": "Origin",
+    "title": "Why Z-industry?",
+    "paragraphs": [
+      "Z-industry was born from the desire to build useful technology products, driven by a new generation of entrepreneurs. The project starts in France, with French as its priority language.",
+      "Rather than being limited to a single product, Z-industry is designed as a platform: a common entry point for several digital services that will come to life gradually."
+    ]
+  },
+  "zMeaning": {
+    "eyebrow": "The Z",
+    "title": "What the letter Z stands for.",
+    "description": "One letter, several intentions.",
+    "items": [
+      {
+        "title": "Generation Z",
+        "text": "The energy of a generation born with digital technology and ready to shape it."
+      },
+      {
+        "title": "Innovation",
+        "text": "A constant curiosity for emerging technologies and how they are used."
+      },
+      {
+        "title": "New entrepreneurs",
+        "text": "Inspiring people to create, learn and build their own projects."
+      },
+      {
+        "title": "Transforming industries",
+        "text": "Modernising entire sectors through relevant digital tools."
+      }
+    ]
+  },
+  "mission": {
+    "eyebrow": "Mission",
+    "title": "Our mission",
+    "text": "To design useful, accessible and reliable digital products that simplify learning, work and creation."
+  },
+  "vision": {
+    "eyebrow": "Vision",
+    "title": "Our vision",
+    "text": "To gradually become a group bringing several technology activities together under one identity, with users and services in multiple countries."
+  },
+  "philosophy": {
+    "eyebrow": "Philosophy",
+    "title": "What guides our choices.",
+    "items": [
+      {
+        "title": "Utility first",
+        "text": "Every product must solve a real need before trying to be spectacular."
+      },
+      {
+        "title": "Transparency",
+        "text": "We state what exists, what is in progress and what is still just an idea."
+      },
+      {
+        "title": "Simplicity",
+        "text": "Clear interfaces, short journeys, little noise."
+      },
+      {
+        "title": "Lasting quality",
+        "text": "Maintainable code and an architecture that can evolve without starting over."
+      }
+    ]
+  },
+  "international": {
+    "eyebrow": "International",
+    "title": "An international ambition.",
+    "text": "The site is available in French and English from its first version, and its architecture makes it possible to add more languages. The launch market is France; the goal is eventually to serve users in several countries.",
+    "points": [
+      "French as the priority language at launch",
+      "English available from the first version",
+      "Architecture ready for additional languages"
+    ]
+  },
+  "approach": {
+    "eyebrow": "Innovation",
+    "title": "Our approach to innovation.",
+    "text": "We favour testable ideas: define a precise need, build a simple first version, then improve it based on what actually works. Technologies — AI included — are means serving real uses, not marketing arguments."
+  },
+  "today": {
+    "eyebrow": "Transparency",
+    "title": "Where do we stand today?",
+    "text": "Z-industry is at a very early stage. This website is the first building block of the platform: no application is published yet, and we claim no partners, clients or figures. Each step forward will be shared as it happens."
+  }
+}

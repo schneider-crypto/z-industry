@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://z-industry.tech/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://z-industry.tech/fr/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://z-industry.tech/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://z-industry.tech/en/" />
+  </url>
+  <url>
+    <loc>https://z-industry.tech/en/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://z-industry.tech/fr/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://z-industry.tech/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://z-industry.tech/en/" />
+  </url>
+  <url>
+    <loc>https://z-industry.tech/fr/about/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://z-industry.tech/fr/about/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://z-industry.tech/en/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://z-industry.tech/en/about/" />
+  </url>
+  <url>
+    <loc>https://z-industry.tech/en/about/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://z-industry.tech/fr/about/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://z-industry.tech/en/about/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://z-industry.tech/en/about/" />
+  </url>
+  <url>
+    <loc>https://z-industry.tech/fr/ecosystem/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://z-industry.tech/fr/ecosystem/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://z-industry.tech/en/ecosystem/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://z-industry.tech/en/ecosystem/" />
+  </url>
+  <url>
+    <loc>https://z-industry.tech/en/ecosystem/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://z-industry.tech/fr/ecosystem/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://z-industry.tech/en/ecosystem/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://z-industry.tech/en/ecosystem/" />
+  </url>
+  <url>
+    <loc>https://z-industry.tech/fr/innovation/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://z-industry.tech/fr/innovation/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://z-industry.tech/en/innovation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://z-industry.tech/en/innovation/" />
+  </url>
+  <url>
+    <loc>https://z-industry.tech/en/innovation/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://z-industry.tech/fr/innovation/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://z-industry.tech/en/innovation/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://z-industry.tech/en/innovation/" />
+  </url>
+  <url>
+    <loc>https://z-industry.tech/fr/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://z-industry.tech/fr/contact/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://z-industry.tech/en/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://z-industry.tech/en/contact/" />
+  </url>
+  <url>
+    <loc>https://z-industry.tech/en/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://z-industry.tech/fr/contact/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://z-industry.tech/en/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://z-industry.tech/en/contact/" />
+  </url>
+</urlset>

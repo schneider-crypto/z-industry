@@ -1,0 +1,70 @@
+{
+  "seo": {
+    "title": "Ecosystem — Z-industry",
+    "description": "The catalogue of products envisioned by Z-industry: Z-Languages, Z-Drive, Z-AI and Z-Dev. Provisional names, no product published yet."
+  },
+  "hero": {
+    "eyebrow": "Ecosystem",
+    "title": "The products we are preparing.",
+    "lead": "A catalogue of the applications under consideration. Names, descriptions and subdomains are provisional, and no application is available yet."
+  },
+  "search": {
+    "label": "Search a product",
+    "placeholder": "Name, topic or category…"
+  },
+  "filters": {
+    "label": "Filter by category",
+    "all": "All"
+  },
+  "results": {
+    "count": "Products shown: {{shown}} of {{total}}."
+  },
+  "empty": {
+    "title": "No results",
+    "text": "No product matches your search. Try another term or reset the filters.",
+    "reset": "Reset filters"
+  },
+  "note": "Names and subdomains shown are provisional. A link only appears on a product card once a real public destination exists.",
+  "status": {
+    "concept": "Concept",
+    "planned": "Planned",
+    "development": "In development",
+    "beta": "Beta",
+    "live": "Available"
+  },
+  "card": {
+    "showDetails": "Show details",
+    "hideDetails": "Hide details",
+    "features": "Envisioned features",
+    "plannedAddress": "Envisioned address (provisional)",
+    "visit": "Visit {{name}}",
+    "unavailable": "Not available yet"
+  },
+  "projects": {
+    "languages": {
+      "tagline": "Learn languages with interactive exercises and AI.",
+      "description": "A language-learning platform built around interactive exercises, vocabulary, grammar and progress tracking. Artificial intelligence features are envisioned to personalise learning.",
+      "features": [
+        "Interactive exercises",
+        "Vocabulary and grammar",
+        "Progress tracking",
+        "Envisioned AI features"
+      ]
+    },
+    "drive": {
+      "tagline": "Prepare for the French driving theory test, methodically.",
+      "description": "An educational platform to prepare for the French driving theory test (code de la route): quizzes, mock exams, statistics and personalised tracking to spot what needs more work.",
+      "features": ["Topic quizzes", "Mock exams", "Success statistics", "Personalised tracking"]
+    },
+    "ai": {
+      "tagline": "AI tools, assistants and automation.",
+      "description": "A platform bringing together artificial intelligence tools, assistants and automation services, with the ambition of making them simple to use.",
+      "features": ["Artificial intelligence tools", "Assistants", "Automation services"]
+    },
+    "dev": {
+      "tagline": "Learn to code and build digital skills.",
+      "description": "A platform dedicated to learning programming and developing digital skills, so you can progress step by step.",
+      "features": ["Learning paths", "Hands-on programming practice", "Digital skills"]
+    }
+  }
+}

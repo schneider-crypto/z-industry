@@ -1,0 +1,40 @@
+{
+  "skipToContent": "Aller au contenu principal",
+  "nav": {
+    "main": "Navigation principale",
+    "footer": "Navigation du pied de page",
+    "home": "Accueil",
+    "about": "À propos",
+    "ecosystem": "Écosystème",
+    "innovation": "Innovation",
+    "contact": "Contact"
+  },
+  "menu": {
+    "open": "Ouvrir le menu",
+    "close": "Fermer le menu"
+  },
+  "language": {
+    "label": "Langue"
+  },
+  "actions": {
+    "discoverEcosystem": "Découvrir l’écosystème",
+    "ourVision": "Notre vision",
+    "contactUs": "Nous contacter",
+    "backHome": "Retour à l’accueil"
+  },
+  "categories": {
+    "ai": "Intelligence artificielle",
+    "education": "Éducation numérique",
+    "software": "Logiciels",
+    "automation": "Automatisation",
+    "immersive": "Technologies immersives",
+    "services": "Services numériques"
+  },
+  "footer": {
+    "description": "Une plateforme technologique en construction, qui ambitionne de réunir progressivement plusieurs produits numériques.",
+    "explore": "Explorer",
+    "ecosystem": "Écosystème",
+    "rights": "Tous droits réservés.",
+    "inProgress": "Projet en construction : les produits présentés sont en phase de conception."
+  }
+}

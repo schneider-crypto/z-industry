@@ -1,0 +1,70 @@
+{
+  "seo": {
+    "title": "Écosystème — Z-industry",
+    "description": "Le catalogue des produits envisagés par Z-industry : Z-Languages, Z-Drive, Z-AI et Z-Dev. Noms provisoires, aucun produit encore publié."
+  },
+  "hero": {
+    "eyebrow": "Écosystème",
+    "title": "Les produits que nous préparons.",
+    "lead": "Un catalogue des applications envisagées. Les noms, descriptions et sous-domaines sont provisoires, et aucune application n’est encore disponible."
+  },
+  "search": {
+    "label": "Rechercher un produit",
+    "placeholder": "Nom, thème ou catégorie…"
+  },
+  "filters": {
+    "label": "Filtrer par catégorie",
+    "all": "Toutes"
+  },
+  "results": {
+    "count": "Produits affichés : {{shown}} sur {{total}}."
+  },
+  "empty": {
+    "title": "Aucun résultat",
+    "text": "Aucun produit ne correspond à votre recherche. Essayez un autre terme ou réinitialisez les filtres.",
+    "reset": "Réinitialiser les filtres"
+  },
+  "note": "Les noms et sous-domaines indiqués sont provisoires. Un lien n’apparaît sur une fiche que lorsqu’une destination publique réelle existe.",
+  "status": {
+    "concept": "Concept",
+    "planned": "Planifié",
+    "development": "En développement",
+    "beta": "Bêta",
+    "live": "Disponible"
+  },
+  "card": {
+    "showDetails": "Voir le détail",
+    "hideDetails": "Masquer le détail",
+    "features": "Fonctionnalités envisagées",
+    "plannedAddress": "Adresse envisagée (provisoire)",
+    "visit": "Visiter {{name}}",
+    "unavailable": "Pas encore disponible"
+  },
+  "projects": {
+    "languages": {
+      "tagline": "Apprendre les langues avec des exercices interactifs et l’IA.",
+      "description": "Plateforme d’apprentissage des langues pensée autour d’exercices interactifs, de vocabulaire, de grammaire et d’un suivi de progression. Des fonctionnalités d’intelligence artificielle sont envisagées pour personnaliser l’apprentissage.",
+      "features": [
+        "Exercices interactifs",
+        "Vocabulaire et grammaire",
+        "Suivi de la progression",
+        "Fonctionnalités d’IA envisagées"
+      ]
+    },
+    "drive": {
+      "tagline": "Se préparer au code de la route avec méthode.",
+      "description": "Plateforme pédagogique de préparation au code de la route : quiz, examens blancs, statistiques et suivi personnalisé pour identifier les points à retravailler.",
+      "features": ["Quiz thématiques", "Examens blancs", "Statistiques de réussite", "Suivi personnalisé"]
+    },
+    "ai": {
+      "tagline": "Des outils d’IA, des assistants et de l’automatisation.",
+      "description": "Plateforme regroupant des outils d’intelligence artificielle, des assistants et des services d’automatisation, avec l’ambition de les rendre simples à utiliser.",
+      "features": ["Outils d’intelligence artificielle", "Assistants", "Services d’automatisation"]
+    },
+    "dev": {
+      "tagline": "Apprendre à programmer et acquérir des compétences numériques.",
+      "description": "Plateforme dédiée à l’apprentissage de la programmation et au développement de compétences numériques, pour progresser pas à pas.",
+      "features": ["Parcours d’apprentissage", "Pratique de la programmation", "Compétences numériques"]
+    }
+  }
+}

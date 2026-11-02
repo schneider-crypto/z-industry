@@ -1,0 +1,40 @@
+{
+  "skipToContent": "Skip to main content",
+  "nav": {
+    "main": "Main navigation",
+    "footer": "Footer navigation",
+    "home": "Home",
+    "about": "About",
+    "ecosystem": "Ecosystem",
+    "innovation": "Innovation",
+    "contact": "Contact"
+  },
+  "menu": {
+    "open": "Open menu",
+    "close": "Close menu"
+  },
+  "language": {
+    "label": "Language"
+  },
+  "actions": {
+    "discoverEcosystem": "Discover the ecosystem",
+    "ourVision": "Our vision",
+    "contactUs": "Contact us",
+    "backHome": "Back to home"
+  },
+  "categories": {
+    "ai": "Artificial intelligence",
+    "education": "Digital education",
+    "software": "Software",
+    "automation": "Automation",
+    "immersive": "Immersive technologies",
+    "services": "Digital services"
+  },
+  "footer": {
+    "description": "A technology platform under construction, aiming to gradually bring together several digital products.",
+    "explore": "Explore",
+    "ecosystem": "Ecosystem",
+    "rights": "All rights reserved.",
+    "inProgress": "Project under construction: the products shown are at the concept stage."
+  }
+}

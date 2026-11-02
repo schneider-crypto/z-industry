@@ -1,0 +1,94 @@
+{
+  "seo": {
+    "title": "À propos — Z-industry",
+    "description": "Origine, mission, vision et philosophie de Z-industry : un projet technologique en construction, à ambition internationale."
+  },
+  "hero": {
+    "eyebrow": "À propos",
+    "title": "Une nouvelle génération d’industrie numérique.",
+    "lead": "Z-industry est un projet en construction. Voici d’où il vient, ce qu’il cherche à accomplir et comment il compte y parvenir."
+  },
+  "origin": {
+    "eyebrow": "Origine",
+    "title": "Pourquoi Z-industry ?",
+    "paragraphs": [
+      "Z-industry est né de l’envie de construire des produits technologiques utiles, portés par une nouvelle génération d’entrepreneurs. Le projet démarre en France, avec le français comme langue prioritaire.",
+      "Plutôt que de se limiter à un seul produit, Z-industry est conçu comme une plateforme : un point d’entrée commun pour plusieurs services numériques qui verront le jour progressivement."
+    ]
+  },
+  "zMeaning": {
+    "eyebrow": "Le Z",
+    "title": "La signification de la lettre Z.",
+    "description": "Une seule lettre, plusieurs intentions.",
+    "items": [
+      {
+        "title": "Génération Z",
+        "text": "L’énergie d’une génération née avec le numérique et prête à le façonner."
+      },
+      {
+        "title": "Innovation",
+        "text": "Une curiosité constante pour les technologies émergentes et leurs usages."
+      },
+      {
+        "title": "Nouveaux entrepreneurs",
+        "text": "Donner envie de créer, d’apprendre et de construire ses propres projets."
+      },
+      {
+        "title": "Transformation des industries",
+        "text": "Moderniser des secteurs entiers grâce à des outils numériques pertinents."
+      }
+    ]
+  },
+  "mission": {
+    "eyebrow": "Mission",
+    "title": "Notre mission",
+    "text": "Concevoir des produits numériques utiles, accessibles et fiables, qui simplifient l’apprentissage, le travail et la création."
+  },
+  "vision": {
+    "eyebrow": "Vision",
+    "title": "Notre vision",
+    "text": "Devenir, progressivement, un groupe réunissant plusieurs activités technologiques sous une même identité, avec des utilisateurs et des services dans plusieurs pays."
+  },
+  "philosophy": {
+    "eyebrow": "Philosophie",
+    "title": "Ce qui guide nos choix.",
+    "items": [
+      {
+        "title": "L’utilité d’abord",
+        "text": "Chaque produit doit résoudre un besoin réel avant d’être spectaculaire."
+      },
+      {
+        "title": "La transparence",
+        "text": "Nous indiquons ce qui existe, ce qui est en cours et ce qui reste à l’état d’idée."
+      },
+      {
+        "title": "La simplicité",
+        "text": "Des interfaces claires, des parcours courts, peu de bruit."
+      },
+      {
+        "title": "La qualité durable",
+        "text": "Un code maintenable et une architecture qui peut évoluer sans tout reconstruire."
+      }
+    ]
+  },
+  "international": {
+    "eyebrow": "International",
+    "title": "Une ambition internationale.",
+    "text": "Le site est disponible en français et en anglais dès sa première version, et son architecture permet d’ajouter d’autres langues. Le marché de départ est la France ; l’objectif est de servir, à terme, des utilisateurs dans plusieurs pays.",
+    "points": [
+      "Français prioritaire au lancement",
+      "Anglais disponible dès la première version",
+      "Architecture prête pour de nouvelles langues"
+    ]
+  },
+  "approach": {
+    "eyebrow": "Innovation",
+    "title": "Notre approche de l’innovation.",
+    "text": "Nous privilégions les idées testables : définir un besoin précis, concevoir une première version simple, puis l’améliorer à partir de ce qui fonctionne réellement. Les technologies — dont l’IA — sont des moyens au service des usages, pas des arguments marketing."
+  },
+  "today": {
+    "eyebrow": "Transparence",
+    "title": "Où en sommes-nous aujourd’hui ?",
+    "text": "Z-industry est à un stade très précoce. Ce site est la première brique de la plateforme : aucune application n’est encore publiée, et nous ne revendiquons ni partenaires, ni clients, ni chiffres. Chaque avancée sera communiquée au fur et à mesure."
+  }
+}

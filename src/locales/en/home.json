@@ -1,0 +1,72 @@
+{
+  "seo": {
+    "title": "Z-industry — The Next Generation of Industry",
+    "description": "Z-industry is a technology venture under construction: AI, software, digital education and automation. Discover our vision and the products we are exploring."
+  },
+  "hero": {
+    "badge": "Project under construction",
+    "title": "Building technology for a new generation.",
+    "subtitle": "Z-industry is an entrepreneurial technology project that aims to gradually bring together digital products: artificial intelligence, software, education and automation.",
+    "facts": [
+      { "label": "Stage", "value": "Concept phase" },
+      { "label": "Launch market", "value": "France" },
+      { "label": "Languages", "value": "Français · English" },
+      { "label": "Domain", "value": "z-industry.tech" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Overview",
+    "title": "One central platform, independent products.",
+    "description": "Z-industry is the institutional and technology gateway. Each future product can evolve at its own pace, on its own subdomain, without affecting the brand identity.",
+    "items": [
+      {
+        "title": "A single gateway",
+        "text": "The main site presents the vision, the products being prepared and their real stage of progress."
+      },
+      {
+        "title": "Independent products",
+        "text": "Each application is designed as a standalone service, eventually reachable through its own subdomain."
+      },
+      {
+        "title": "Built for the world",
+        "text": "French and English are available from day one, with an architecture ready for more languages."
+      }
+    ]
+  },
+  "vision": {
+    "eyebrow": "Vision",
+    "title": "A brand that can grow with its ideas.",
+    "text": "The letter Z stands for Generation Z, innovation and a new generation of entrepreneurs. Our ambition is to help transform industries through useful, accessible and reliable digital tools — moving step by step and staying transparent about what already exists.",
+    "points": [
+      {
+        "title": "Ambitious",
+        "text": "Aiming for an international presence across several technology fields."
+      },
+      {
+        "title": "Transparent",
+        "text": "Clearly stating what is published, in development, or still a concept."
+      },
+      {
+        "title": "Scalable",
+        "text": "An identity and an architecture able to welcome new activities."
+      }
+    ]
+  },
+  "ecosystem": {
+    "eyebrow": "Ecosystem",
+    "title": "{{total}} products under study.",
+    "description": "These are the products currently being considered. They are at the concept stage: no application is available yet.",
+    "cta": "Explore the ecosystem"
+  },
+  "domains": {
+    "eyebrow": "Innovation",
+    "title": "The fields we are exploring.",
+    "description": "Research and development directions — not products that have already shipped.",
+    "cta": "See the technology vision"
+  },
+  "cta": {
+    "title": "A question, an idea, a collaboration?",
+    "text": "Find out where our contact channel stands and how to reach us.",
+    "button": "Go to the contact page"
+  }
+}

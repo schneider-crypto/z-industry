@@ -1,0 +1,50 @@
+{
+  "seo": {
+    "title": "Contact — Z-industry",
+    "description": "Get in touch with Z-industry. The contact channel is being set up: see the available information and the form."
+  },
+  "hero": {
+    "eyebrow": "Contact",
+    "title": "Get in touch.",
+    "lead": "A question, an idea or a collaboration proposal? Here is where our contact channel stands."
+  },
+  "details": {
+    "title": "Contact details",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "social": "Social",
+    "pendingTitle": "Contact details coming soon",
+    "pending": "No professional email address is active yet for z-industry.tech. It will be published here as soon as it is set up."
+  },
+  "form": {
+    "title": "Contact form",
+    "intro": "Fields marked with an asterisk (*) are required.",
+    "errorsSummary": "Please correct the following fields:",
+    "submit": "Send message",
+    "submitting": "Sending…",
+    "fields": {
+      "name": { "label": "Name" },
+      "email": { "label": "Email address" },
+      "subject": { "label": "Subject" },
+      "message": { "label": "Message" },
+      "consent": {
+        "label": "I agree that this information may be used to respond to my request."
+      }
+    },
+    "status": {
+      "success": "Message sent. Thank you, we will get back to you.",
+      "error": "Sending failed. Please try again later.",
+      "unavailable": "The sending service is not configured yet: your message has not been sent. Your information is kept in the form."
+    }
+  },
+  "errors": {
+    "required": "This field is required.",
+    "nameLength": "The name must be between 2 and 100 characters.",
+    "emailInvalid": "Enter a valid email address.",
+    "subjectLength": "The subject must be between 3 and 150 characters.",
+    "messageShort": "The message must be at least 10 characters long.",
+    "messageLong": "The message cannot exceed 2,000 characters.",
+    "consentRequired": "Please accept to continue."
+  }
+}

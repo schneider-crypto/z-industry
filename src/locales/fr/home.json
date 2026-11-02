@@ -1,0 +1,72 @@
+{
+  "seo": {
+    "title": "Z-industry — The Next Generation of Industry",
+    "description": "Z-industry est un projet technologique en construction : IA, logiciels, éducation numérique et automatisation. Découvrez notre vision et les produits à l’étude."
+  },
+  "hero": {
+    "badge": "Projet en construction",
+    "title": "Construire les technologies d’une nouvelle génération.",
+    "subtitle": "Z-industry est un projet entrepreneurial technologique qui ambitionne de réunir progressivement des produits numériques : intelligence artificielle, logiciels, éducation et automatisation.",
+    "facts": [
+      { "label": "Stade", "value": "Phase de conception" },
+      { "label": "Marché de départ", "value": "France" },
+      { "label": "Langues", "value": "Français · English" },
+      { "label": "Domaine", "value": "z-industry.tech" }
+    ]
+  },
+  "intro": {
+    "eyebrow": "Présentation",
+    "title": "Une plateforme centrale, des produits indépendants.",
+    "description": "Z-industry sert de portail institutionnel et technologique. Chaque produit futur pourra évoluer à son rythme, sur son propre sous-domaine, sans remettre en cause l’identité de la marque.",
+    "items": [
+      {
+        "title": "Un portail unique",
+        "text": "Le site principal présente la vision, les produits en préparation et leur état d’avancement réel."
+      },
+      {
+        "title": "Des produits indépendants",
+        "text": "Chaque application est pensée comme un service autonome, accessible à terme via un sous-domaine dédié."
+      },
+      {
+        "title": "Pensé pour l’international",
+        "text": "Le français et l’anglais sont disponibles dès le lancement, avec une architecture prête pour d’autres langues."
+      }
+    ]
+  },
+  "vision": {
+    "eyebrow": "Vision",
+    "title": "Une marque qui peut grandir avec ses idées.",
+    "text": "La lettre Z évoque la génération Z, l’innovation et une nouvelle génération d’entrepreneurs. Notre ambition est de contribuer à la transformation des industries par des outils numériques utiles, accessibles et fiables — en avançant étape par étape et en restant transparents sur ce qui existe déjà.",
+    "points": [
+      {
+        "title": "Ambitieux",
+        "text": "Viser une présence internationale et plusieurs domaines technologiques."
+      },
+      {
+        "title": "Transparent",
+        "text": "Indiquer clairement ce qui est publié, en développement ou encore à l’état de concept."
+      },
+      {
+        "title": "Évolutif",
+        "text": "Une identité et une architecture capables d’accueillir de nouvelles activités."
+      }
+    ]
+  },
+  "ecosystem": {
+    "eyebrow": "Écosystème",
+    "title": "{{total}} produits à l’étude.",
+    "description": "Voici les produits actuellement envisagés. Ils sont à l’état de concept : aucune application n’est encore disponible.",
+    "cta": "Explorer l’écosystème"
+  },
+  "domains": {
+    "eyebrow": "Innovation",
+    "title": "Les domaines que nous explorons.",
+    "description": "Des axes de recherche et de développement, pas des produits déjà livrés.",
+    "cta": "Voir la vision technologique"
+  },
+  "cta": {
+    "title": "Une question, une idée, une collaboration ?",
+    "text": "Découvrez où en est notre canal de contact et comment nous joindre.",
+    "button": "Aller à la page contact"
+  }
+}

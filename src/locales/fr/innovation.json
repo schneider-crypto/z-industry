@@ -1,0 +1,52 @@
+{
+  "seo": {
+    "title": "Innovation — Z-industry",
+    "description": "Les domaines d’innovation explorés par Z-industry : intelligence artificielle, éducation numérique, logiciels, automatisation, technologies immersives et services numériques."
+  },
+  "hero": {
+    "eyebrow": "Innovation",
+    "title": "Les domaines que nous explorons.",
+    "lead": "Une vision technologique en construction. Ces axes décrivent nos intentions : ils ne signifient pas que des produits correspondants existent déjà."
+  },
+  "notice": {
+    "title": "Une vision, pas un bilan",
+    "text": "Les domaines ci-dessous sont des orientations de recherche et de développement. Consultez la page Écosystème pour connaître l’état réel de chaque produit."
+  },
+  "labels": {
+    "stage": "Exploration",
+    "directions": "Pistes envisagées",
+    "relatedProjects": "Produits liés",
+    "noRelated": "Aucun produit associé pour le moment."
+  },
+  "domains": {
+    "ai": {
+      "text": "Des assistants et des outils d’intelligence artificielle au service d’usages concrets : apprendre, créer, automatiser.",
+      "directions": ["Assistants spécialisés", "Personnalisation de l’apprentissage", "Outils d’aide à la création"]
+    },
+    "education": {
+      "text": "Des parcours d’apprentissage interactifs, mesurables et accessibles, de la langue au code de la route.",
+      "directions": ["Exercices interactifs", "Suivi de progression", "Évaluation et révision"]
+    },
+    "software": {
+      "text": "Conception de logiciels et d’applications web et mobiles, avec une architecture maintenable.",
+      "directions": ["Applications web", "Applications mobiles", "Plateformes évolutives"]
+    },
+    "automation": {
+      "text": "Automatiser les tâches répétitives pour libérer du temps et réduire les erreurs.",
+      "directions": ["Flux de travail automatisés", "Intégrations entre services", "Assistants opérationnels"]
+    },
+    "immersive": {
+      "text": "Une exploration à plus long terme des technologies immersives et du métavers.",
+      "directions": ["Expériences 3D", "Espaces collaboratifs virtuels", "Veille technologique"]
+    },
+    "services": {
+      "text": "Des services numériques complémentaires, pensés pour accompagner les produits de l’écosystème.",
+      "directions": ["Services en ligne", "Outils pour les entreprises", "Accompagnement numérique"]
+    }
+  },
+  "cta": {
+    "title": "Suivre l’avancement réel",
+    "text": "L’écosystème indique le statut de chaque produit : concept, en développement, bêta ou disponible.",
+    "button": "Voir l’écosystème"
+  }
+}
