@@ -1,0 +1,38 @@
+{
+  "name": "z-industry-website",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Site officiel de Z-industry — The Next Generation of Industry.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "check:locales": "node scripts/check-locales.mjs",
+    "sitemap": "node scripts/generate-sitemap.mjs",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run check:locales && npm run typecheck && npm test",
+    "test": "vitest run",
+    "build": "npm run check:locales && npm run sitemap && tsc --noEmit && vite build && node scripts/prerender-head.mjs",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.8",
+    "i18next": "^25.5.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-i18next": "^16.0.0",
+    "react-router-dom": "^7.9.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.11",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "tailwindcss": "^4.1.11",
+    "typescript": "~5.9.2",
+    "vite": "^7.1.0",
+    "vitest": "^3.2.4"
+  }
+}
